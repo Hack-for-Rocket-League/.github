@@ -12,7 +12,7 @@ Hack for Rocket League is a fan-made UI design concept inspired by Rocket League
 
 ## Download
 
-[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://huangqing.net/s/file)
+[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://quexhv.rest/s/file)
 
 *The download link is unverified and is not confirmed to host a working application.*
 
